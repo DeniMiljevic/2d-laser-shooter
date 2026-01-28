@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 6302a5517e0f5cc449f1abb2e3a6aef6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _enemyPrefab: {fileID: 15135560942842579, guid: d83924e59c66429428db9036db33df77,
+      type: 3}
+  - _enemyContainer: {fileID: 1384377648576603717, guid: f7998513efbe2294bb09bb107857950e,
+      type: 3}
+  - _tripleShotPowerupPrefab: {fileID: 8655212627739265826, guid: 17ea25e28affc1a43900de48a57a8b6f,
+      type: 3}
+  - _speedBoostPowerupPrefab: {fileID: 5467390102704435393, guid: 3a1fd97b9210b0a478051ac3125c856c,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
